@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aiMessage</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="app">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>aiMessage</h1>
+                <p>All your messages, one place, AI-powered</p>
+            </div>
+            <div class="platform-filters">
+                <button class="platform-filter active" data-platform="all">All</button>
+                <button class="platform-filter" data-platform="whatsapp">WhatsApp</button>
+                <button class="platform-filter" data-platform="sms">SMS</button>
+                <button class="platform-filter" data-platform="telegram">Telegram</button>
+                <button class="platform-filter" data-platform="discord">Discord</button>
+            </div>
+            <div class="conversation-list" id="conversation-list"></div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-area" id="chat-area">
+            <div class="chat-placeholder">
+                <div class="logo">&#x1F4AC;</div>
+                <p>Select a conversation to start chatting</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
